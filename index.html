@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>UAE UNION DAY • 2 DECEMBER | Happy Eid Al Etihad Card Maker</title>
+  <meta name="description" content="Type a name, pick one of 3 original designs, and download a custom Happy Eid Al Etihad card as a high-resolution PNG in English and Arabic." />
+
+  <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans (English) + Amiri & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Cairo', 'sans-serif'],
+            display: ['"Space Grotesk"', 'Cairo', 'sans-serif'],
+            arabic: ['Cairo', 'Amiri', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+          },
+          colors: {
+            obsidian: '#06090F',
+            cyberpanel: '#0C121D',
+            electriccyan: '#00FFFF',
+            emeraldgold: '#F59E0B',
+            uaered: '#EF233C',
+            uaegreen: '#009E60',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    html, body {
+      background-color: #06090F;
+      color: #F8FAFC;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      scroll-behavior: smooth;
+    }
+
+    /* Futuristic Cyber-Emirates Ambient Mesh Background */
+    .cyber-mesh-bg {
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(0, 255, 255, 0.09) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(0, 158, 96, 0.11) 0%, transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(245, 158, 11, 0.09) 0%, transparent 48%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 42px 42px, 42px 42px;
+    }
+
+    /* Frosted Obsidian Card Container */
+    .obsidian-card {
+      background: linear-gradient(155deg, rgba(14, 21, 34, 0.85), rgba(8, 12, 20, 0.94));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(0, 255, 255, 0.12);
+      box-shadow: 0 24px 50px -15px rgba(0, 0, 0, 0.75);
+    }
+
+    /* UAE 4-Color Top Accent Bar */
+    .uae-flag-bar {
+      background: linear-gradient(90deg, #EF233C 0%, #EF233C 25%, #009E60 25%, #009E60 50%, #FFFFFF 50%, #FFFFFF 75%, #111827 75%, #111827 100%);
+    }
+
+    /* Interactive Design Selector Card */
+    .theme-selector-btn {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .theme-selector-btn:active {
+      transform: scale(0.97);
+    }
+    .theme-selector-btn.selected {
+      border-color: #00FFFF;
+      box-shadow: 0 0 0 2px rgba(0, 255, 255, 0.28), 0 14px 30px -10px rgba(0, 255, 255, 0.32);
+    }
+
+    /* Animated Light Sweep on Primary Button */
+    @keyframes sweepGlow {
+      0% { transform: translateX(-130%) skewX(-20deg); }
+      100% { transform: translateX(260%) skewX(-20deg); }
+    }
+    .cta-sweep::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 42%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      animation: sweepGlow 3.2s infinite ease-in-out;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #06090F;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="cyber-mesh-bg min-h-screen font-sans antialiased selection:bg-cyan-400/30 selection:text-cyan-100">
+
+  <!-- Top UAE Flag Color Bar -->
+  <div class="uae-flag-bar h-1.5 w-full"></div>
+
+  <!-- ===================================================================== -->
+  <!-- 1) TOP NAVIGATION BAR                                                 -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-cyan-400/15 bg-[#06090F]/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <!-- Brand Identity -->
+      <a href="#celebrate-hero" class="flex items-center gap-3 group">
+        <div class="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-cyan-400/40 bg-gradient-to-br from-cyan-500/20 via-slate-950 to-emerald-500/20 shadow-inner transition group-hover:border-cyan-300">
+          <!-- Custom SVG Geometric Octagram & Crescent Emblem -->
+          <svg class="h-6 w-6 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="5" y="5" width="14" height="14" rx="2" stroke="#00FFFF" />
+            <rect x="5" y="5" width="14" height="14" rx="2" transform="rotate(45 12 12)" stroke="#F59E0B" />
+            <circle cx="12" cy="12" r="2.5" fill="#009E60" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display text-xs font-bold tracking-wider text-white sm:text-sm">
+              UAE UNION DAY • 2 DECEMBER
+            </span>
+          </div>
+          <p class="font-arabic text-xs font-semibold text-cyan-300">
+            يوم الاتحاد الإماراتي
+          </p>
+        </div>
+      </a>
+
+      <!-- Quick Navigation Links -->
+      <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-slate-300">
+        <a href="#celebrate-hero" class="transition hover:text-cyan-300">Celebrate</a>
+        <a href="#explore-designs" class="transition hover:text-cyan-300">Card Themes</a>
+        <a href="#customize-workspace" class="transition hover:text-cyan-300">Create Card</a>
+      </nav>
+
+      <!-- Mobile & Desktop Quick Action Button -->
+      <a href="#customize-workspace" class="inline-flex items-center gap-1.5 rounded-xl border border-cyan-400/40 bg-cyan-400/15 px-3.5 py-2 text-xs font-bold text-cyan-200 transition hover:bg-cyan-400/25 active:scale-95 sm:px-4">
+        <span>Create Card</span>
+        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <line x1="12" y1="5" x2="12" y2="19" />
+          <polyline points="19 12 12 19 5 12" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 sm:pt-10">
+
+    <!-- ===================================================================== -->
+    <!-- 2) HERO SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <section id="celebrate-hero" class="relative mb-12 overflow-hidden rounded-3xl border border-cyan-400/20 bg-gradient-to-b from-[#0D1524]/95 to-[#070B13]/95 p-6 shadow-2xl sm:mb-16 sm:p-10 lg:p-12">
+      <!-- Ambient Cyber Glows -->
+      <div class="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-emerald-500/10 blur-3xl"></div>
+
+      <div class="relative z-10 mx-auto max-w-3xl text-center">
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-emerald-300">
+          <span class="h-2 w-2 rounded-full bg-cyan-400 animate-ping"></span>
+          <span>55TH UAE NATIONAL DAY DIGITAL ATELIER</span>
+        </div>
+
+        <h1 class="font-display text-2xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+          CELEBRATING <span class="bg-gradient-to-r from-cyan-300 via-teal-200 to-emerald-300 bg-clip-text text-transparent">55 YEARS OF UNITY,</span> <span class="bg-gradient-to-r from-amber-300 to-yellow-200 bg-clip-text text-transparent">PRIDE &amp; TOMORROW</span>
+        </h1>
+
+        <p class="mt-4 font-amiri text-xl font-bold leading-relaxed text-amber-300 sm:text-2xl" dir="rtl">
+          عيد الاتحاد — دامت الإمارات دار عزٍّ وأمان وازدهار
+        </p>
+
+        <p class="mx-auto mt-3.5 max-w-2xl text-xs leading-relaxed text-slate-300 sm:text-sm">
+          Create custom digital greeting cards in <strong class="text-cyan-300">English &amp; Arabic</strong> for family, friends, and colleagues. Enter any name, pick one of 3 bespoke Emirati card styles, and save a crisp high-resolution PNG directly to your phone.
+        </p>
+
+        <!-- Primary & Secondary Hero CTAs -->
+        <div class="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+          <a href="#customize-workspace" class="cta-sweep relative inline-flex w-full items-center justify-center gap-2 overflow-hidden rounded-2xl bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 px-7 py-3.5 text-xs font-extrabold uppercase tracking-wider text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:brightness-105 active:scale-95 sm:w-auto sm:text-sm">
+            <span>Start Designing &darr;</span>
+          </a>
+          <a href="#explore-designs" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-200 transition hover:border-cyan-400/40 hover:bg-white/10 active:scale-95 sm:w-auto sm:text-sm">
+            <span>Browse 3 Card Styles</span>
+          </a>
+        </div>
+
+        <!-- Sleek 3-Metric Bar -->
+        <div class="mt-9 grid grid-cols-3 gap-2.5 border-t border-white/10 pt-6 sm:gap-5">
+          <div class="rounded-2xl border border-cyan-400/15 bg-cyan-400/[0.03] p-3">
+            <div class="font-display text-sm font-bold text-cyan-300 sm:text-xl">7 EMIRATES</div>
+            <div class="mt-0.5 text-[11px] font-medium text-slate-400 sm:text-xs">One Nation</div>
+          </div>
+          <div class="rounded-2xl border border-amber-400/15 bg-amber-400/[0.03] p-3">
+            <div class="font-display text-sm font-bold text-amber-300 sm:text-xl">3 ARTWORKS</div>
+            <div class="mt-0.5 text-[11px] font-medium text-slate-400 sm:text-xs">Bilingual EN &amp; AR</div>
+          </div>
+          <div class="rounded-2xl border border-emerald-400/15 bg-emerald-400/[0.03] p-3">
+            <div class="font-display text-sm font-bold text-emerald-300 sm:text-xl">HD PNG</div>
+            <div class="mt-0.5 text-[11px] font-medium text-slate-400 sm:text-xs">Instant Phone Download</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3) EXPLORE THE 3 CARD DESIGNS                                         -->
+    <!-- ===================================================================== -->
+    <section id="explore-designs" class="mb-12 scroll-mt-20 sm:mb-16">
+      <div class="mb-7 text-center">
+        <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-cyan-300">
+          CURATED VISUAL EDITIONS
+        </span>
+        <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">
+          EXPLORE THE 3 CARD DESIGNS
+        </h2>
+        <p class="mx-auto mt-2 max-w-xl text-xs text-slate-400 sm:text-sm">
+          Tap any design edition below to apply its custom vector artwork straight onto your live greeting card canvas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <!-- Card Theme 1: Dubai Horizon -->
+        <article class="obsidian-card flex flex-col justify-between rounded-2xl p-5 transition hover:border-cyan-400/50">
+          <div>
+            <div class="mb-3 flex items-center justify-between">
+              <span class="rounded-lg border border-cyan-400/35 bg-cyan-400/10 px-2.5 py-1 text-[11px] font-bold text-cyan-300">
+                Design 01 • Future Skyline
+              </span>
+              <span class="font-arabic text-sm font-bold text-cyan-300">أفق المستقبل</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              1. Dubai Horizon
+            </h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              Futuristic neon-gold architectural skyline showcasing Burj Khalifa, the Museum of the Future torus, and luminous 7-point stars over midnight waves.
+            </p>
+          </div>
+          <button
+            type="button"
+            data-select-design="horizon"
+            class="showcase-apply-btn mt-5 inline-flex w-full items-center justify-between rounded-xl border border-cyan-400/35 bg-cyan-400/15 px-4 py-3 text-xs font-bold text-cyan-200 transition hover:bg-cyan-400/25 active:scale-95"
+          >
+            <span>Use Dubai Horizon Style</span>
+            <span>&rarr;</span>
+          </button>
+        </article>
+
+        <!-- Card Theme 2: Golden Oasis -->
+        <article class="obsidian-card flex flex-col justify-between rounded-2xl p-5 transition hover:border-amber-400/50">
+          <div>
+            <div class="mb-3 flex items-center justify-between">
+              <span class="rounded-lg border border-amber-400/35 bg-amber-400/10 px-2.5 py-1 text-[11px] font-bold text-amber-300">
+                Design 02 • Twilight Dunes
+              </span>
+              <span class="font-arabic text-sm font-bold text-amber-300">واحة الذهب</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              2. Golden Oasis
+            </h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              Glowing twilight desert dunes crowned by a golden crescent moon, swaying date palms, and a soaring Emirati falcon against an emerald-amber sky.
+            </p>
+          </div>
+          <button
+            type="button"
+            data-select-design="oasis"
+            class="showcase-apply-btn mt-5 inline-flex w-full items-center justify-between rounded-xl border border-amber-400/35 bg-amber-400/15 px-4 py-3 text-xs font-bold text-amber-200 transition hover:bg-amber-400/25 active:scale-95"
+          >
+            <span>Use Golden Oasis Style</span>
+            <span>&rarr;</span>
+          </button>
+        </article>
+
+        <!-- Card Theme 3: Emirates Crimson & Emerald -->
+        <article class="obsidian-card flex flex-col justify-between rounded-2xl p-5 transition hover:border-emerald-400/50">
+          <div>
+            <div class="mb-3 flex items-center justify-between">
+              <span class="rounded-lg border border-emerald-400/35 bg-emerald-400/10 px-2.5 py-1 text-[11px] font-bold text-emerald-300">
+                Design 03 • National Gala
+              </span>
+              <span class="font-arabic text-sm font-bold text-emerald-300">فخر الإمارات</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              3. Emirates Crimson &amp; Emerald
+            </h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              Bold flowing UAE flag ribbon waves, an intricate geometric star medallion, and celebratory golden fireworks illuminating the night sky.
+            </p>
+          </div>
+          <button
+            type="button"
+            data-select-design="crimson"
+            class="showcase-apply-btn mt-5 inline-flex w-full items-center justify-between rounded-xl border border-emerald-400/35 bg-emerald-400/15 px-4 py-3 text-xs font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95"
+          >
+            <span>Use Crimson &amp; Emerald Style</span>
+            <span>&rarr;</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4) & 5) INTERACTIVE CUSTOMIZE WORKSPACE + LIVE 1080x1350 CANVAS       -->
+    <!-- ===================================================================== -->
+    <section id="customize-workspace" class="scroll-mt-20">
+      <div class="mb-7 flex flex-col items-start justify-between gap-2 border-b border-white/10 pb-4 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-emerald-300">
+            REAL-TIME CARD GENERATOR
+          </span>
+          <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">
+            CUSTOMIZE YOUR EID AL ETIHAD CARD
+          </h2>
+        </div>
+        <p class="font-arabic text-sm font-bold text-cyan-300">
+          اكتب الاسم واختر التصميم وحمّل بطاقتك • English &amp; Arabic
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-8">
+
+        <!-- LEFT COLUMN: 3-Step Customization Controls (7 Cols) -->
+        <div class="space-y-6 lg:col-span-7">
+
+          <!-- STEP 1: Enter Recipient Name & Sender Name -->
+          <div class="obsidian-card rounded-2xl p-4 sm:p-6">
+            <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3">
+              <div class="flex items-center gap-2.5">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-cyan-400/15 font-display text-xs font-bold text-cyan-300 ring-1 ring-cyan-400/40">1</span>
+                <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white sm:text-base">
+                  Enter Recipient &amp; Sender Names
+                </h3>
+              </div>
+              <span class="font-arabic text-xs font-bold text-cyan-300">الأسماء</span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <!-- To / Recipient -->
+              <div>
+                <label for="toNameInput" class="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-300">
+                  <span>Recipient Name (To)</span>
+                  <span class="font-arabic text-xs text-cyan-300">إلى</span>
+                </label>
+                <div class="relative">
+                  <input
+                    type="text"
+                    id="toNameInput"
+                    maxlength="40"
+                    placeholder="Zayed & Family"
+                    value="Zayed & Family"
+                    class="w-full rounded-xl border border-white/15 bg-[#06090F] px-3.5 py-3 pr-10 text-sm text-white placeholder-slate-500 outline-none transition focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20"
+                  />
+                  <button
+                    type="button"
+                    id="clearToBtn"
+                    aria-label="Clear recipient name"
+                    class="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-slate-400 hover:bg-white/10 hover:text-white"
+                  >
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- From / Sender -->
+              <div>
+                <label for="fromNameInput" class="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-300">
+                  <span>Your Name (From)</span>
+                  <span class="font-arabic text-xs text-amber-300">من</span>
+                </label>
+                <input
+                  type="text"
+                  id="fromNameInput"
+                  maxlength="40"
+                  placeholder="Mariam"
+                  value="Mariam"
+                  class="w-full rounded-xl border border-white/15 bg-[#06090F] px-3.5 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: Select 1 of the 3 Card Designs -->
+          <div class="obsidian-card rounded-2xl p-4 sm:p-6">
+            <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3">
+              <div class="flex items-center gap-2.5">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-400/15 font-display text-xs font-bold text-amber-300 ring-1 ring-amber-400/40">2</span>
+                <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white sm:text-base">
+                  Select 1 of the 3 Card Designs
+                </h3>
+              </div>
+              <span class="font-arabic text-xs font-bold text-amber-300">اختر التصميم</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5 sm:gap-4" role="radiogroup" aria-label="Select Card Design">
+              <!-- Design 1: Dubai Horizon -->
+              <button
+                type="button"
+                data-design="horizon"
+                role="radio"
+                aria-checked="true"
+                class="theme-selector-btn selected group flex flex-col overflow-hidden rounded-2xl border-2 border-white/10 bg-[#070B12] p-1.5 text-left focus:outline-none"
+              >
+                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-slate-900">
+                  <canvas id="previewThumbHorizon" class="h-full w-full object-cover"></canvas>
+                  <span class="selected-tick absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-cyan-400 text-slate-950 shadow-md">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="mt-2 px-1 pb-1">
+                  <p class="truncate text-xs font-bold text-white sm:text-sm">1. Dubai Horizon</p>
+                  <p class="truncate font-arabic text-[11px] font-semibold text-cyan-300">أفق المستقبل</p>
+                </div>
+              </button>
+
+              <!-- Design 2: Golden Oasis -->
+              <button
+                type="button"
+                data-design="oasis"
+                role="radio"
+                aria-checked="false"
+                class="theme-selector-btn group flex flex-col overflow-hidden rounded-2xl border-2 border-white/10 bg-[#070B12] p-1.5 text-left focus:outline-none"
+              >
+                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-slate-900">
+                  <canvas id="previewThumbOasis" class="h-full w-full object-cover"></canvas>
+                  <span class="selected-tick hidden absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-cyan-400 text-slate-950 shadow-md">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="mt-2 px-1 pb-1">
+                  <p class="truncate text-xs font-bold text-white sm:text-sm">2. Golden Oasis</p>
+                  <p class="truncate font-arabic text-[11px] font-semibold text-amber-300">واحة الذهب</p>
+                </div>
+              </button>
+
+              <!-- Design 3: Emirates Crimson & Emerald -->
+              <button
+                type="button"
+                data-design="crimson"
+                role="radio"
+                aria-checked="false"
+                class="theme-selector-btn group flex flex-col overflow-hidden rounded-2xl border-2 border-white/10 bg-[#070B12] p-1.5 text-left focus:outline-none"
+              >
+                <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-slate-900">
+                  <canvas id="previewThumbCrimson" class="h-full w-full object-cover"></canvas>
+                  <span class="selected-tick hidden absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-cyan-400 text-slate-950 shadow-md">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="mt-2 px-1 pb-1">
+                  <p class="truncate text-xs font-bold text-white sm:text-sm">3. Crimson &amp; Emerald</p>
+                  <p class="truncate font-arabic text-[11px] font-semibold text-emerald-300">فخر الإمارات</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Bilingual Greeting Presets, Custom Message & Badges -->
+          <div class="obsidian-card rounded-2xl p-4 sm:p-6">
+            <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3">
+              <div class="flex items-center gap-2.5">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-400/15 font-display text-xs font-bold text-emerald-300 ring-1 ring-emerald-400/40">3</span>
+                <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white sm:text-base">
+                  Bilingual Greeting &amp; Emblems
+                </h3>
+              </div>
+              <span class="font-arabic text-xs font-bold text-emerald-300">رسالة التهنئة</span>
+            </div>
+
+            <!-- 3 Original Bilingual Greeting Presets -->
+            <div class="mb-4">
+              <span class="mb-2 block text-xs font-semibold text-slate-300">
+                Choose a Bilingual Greeting (English &amp; Arabic):
+              </span>
+              <div class="grid grid-cols-1 gap-2 sm:grid-cols-3" id="greetingPresetGroup">
+                <button
+                  type="button"
+                  data-wish="0"
+                  class="wish-choice-btn active rounded-xl border border-cyan-400/50 bg-cyan-400/15 px-3 py-2.5 text-left text-xs font-bold text-cyan-200 transition active:scale-95"
+                >
+                  <div>Joy &amp; Endless Blessings</div>
+                  <div class="mt-0.5 font-arabic text-[11px] font-normal text-slate-300">كل عام وأنتم بخير</div>
+                </button>
+                <button
+                  type="button"
+                  data-wish="1"
+                  class="wish-choice-btn rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-left text-xs font-bold text-slate-300 transition hover:bg-white/10 active:scale-95"
+                >
+                  <div>Unity, Peace &amp; Shine</div>
+                  <div class="mt-0.5 font-arabic text-[11px] font-normal text-slate-400">نبارك لكم عيد الاتحاد</div>
+                </button>
+                <button
+                  type="button"
+                  data-wish="2"
+                  class="wish-choice-btn rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-left text-xs font-bold text-slate-300 transition hover:bg-white/10 active:scale-95"
+                >
+                  <div>Warm Family Wishes</div>
+                  <div class="mt-0.5 font-arabic text-[11px] font-normal text-slate-400">أسمى التهاني والتبريكات</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Editable English Message Box -->
+            <div>
+              <div class="mb-1.5 flex items-center justify-between">
+                <label for="messageTextarea" class="text-xs font-semibold text-slate-300">
+                  Custom English Message (Optional Edit)
+                </label>
+                <span id="msgCounter" class="text-[11px] text-slate-400">79 / 130</span>
+              </div>
+              <textarea
+                id="messageTextarea"
+                rows="2"
+                maxlength="130"
+                class="w-full resize-none rounded-xl border border-white/15 bg-[#06090F] px-3.5 py-2.5 text-xs leading-relaxed text-white placeholder-slate-500 outline-none transition focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 sm:text-sm"
+              >Wishing you joy, pride, and endless blessings on Happy Eid Al Etihad!</textarea>
+            </div>
+
+            <!-- Toggleable Badges: 7 Stars Emblem & 2 Dec Stamp -->
+            <div class="mt-4 flex flex-wrap items-center gap-2.5 border-t border-white/10 pt-4">
+              <button
+                type="button"
+                id="badgeStarsToggle"
+                aria-pressed="true"
+                class="inline-flex items-center gap-1.5 rounded-xl border border-amber-400/45 bg-amber-400/15 px-3.5 py-2 text-xs font-bold text-amber-200 transition active:scale-95"
+              >
+                <span>&#9733; 7 Stars Emblem</span>
+              </button>
+
+              <button
+                type="button"
+                id="badgeStampToggle"
+                aria-pressed="true"
+                class="inline-flex items-center gap-1.5 rounded-xl border border-cyan-400/45 bg-cyan-400/15 px-3.5 py-2 text-xs font-bold text-cyan-200 transition active:scale-95"
+              >
+                <span>2 Dec Stamp</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: Live 1080x1350 Canvas Preview & PNG Export (5 Cols) -->
+        <div class="lg:col-span-5 lg:sticky lg:top-20">
+          <div class="obsidian-card rounded-2xl p-4 sm:p-6">
+            <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3">
+              <h3 class="font-display text-sm font-bold uppercase tracking-wider text-white sm:text-base">
+                Live Card Preview
+              </h3>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/35 bg-cyan-400/10 px-2.5 py-0.5 text-[11px] font-bold text-cyan-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+                1080×1350 PNG
+              </span>
+            </div>
+
+            <!-- High-Resolution Canvas Display Frame -->
+            <div class="mx-auto w-full max-w-[390px] overflow-hidden rounded-2xl border border-cyan-400/25 bg-[#04060A] p-2 shadow-2xl">
+              <canvas
+                id="etihadCardCanvas"
+                width="1080"
+                height="1350"
+                class="block h-auto w-full rounded-xl"
+                aria-label="Live Happy Eid Al Etihad Greeting Card Preview"
+              ></canvas>
+            </div>
+
+            <!-- Primary Download PNG Button -->
+            <div class="mt-5 space-y-2.5">
+              <button
+                type="button"
+                id="downloadCardBtn"
+                class="cta-sweep relative flex w-full items-center justify-center gap-3 overflow-hidden rounded-2xl bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 px-5 py-4 text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:brightness-105 active:scale-[0.98]"
+              >
+                <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <div class="text-left leading-tight">
+                  <div class="font-display text-sm font-extrabold uppercase tracking-wide">
+                    Download PNG Card
+                  </div>
+                  <div class="font-arabic text-xs font-bold text-slate-900">
+                    تحميل البطاقة بصيغة PNG
+                  </div>
+                </div>
+              </button>
+
+              <!-- Copy Greeting Text Button -->
+              <button
+                type="button"
+                id="copyGreetingBtn"
+                class="flex w-full items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-xs font-bold text-slate-200 transition hover:border-cyan-400/40 hover:bg-white/10 active:scale-[0.98]"
+              >
+                <svg class="h-4 w-4 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span>Copy Greeting Text (EN &amp; AR)</span>
+              </button>
+            </div>
+
+            <p class="mt-3 text-center text-[11px] text-slate-400">
+              Optimized for iPhone, Android &amp; Desktop Browsers
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-[#04060A] py-7">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center sm:flex-row sm:px-6 sm:text-left">
+      <div>
+        <div class="font-display text-xs font-bold uppercase tracking-wider text-white sm:text-sm">
+          UAE UNION DAY • 2 DECEMBER <span class="text-cyan-300">|</span> <span class="font-arabic text-amber-300">يوم الاتحاد الإماراتي</span>
+        </div>
+        <p class="mt-1 text-xs text-slate-400">
+          Happy Eid Al Etihad Bilingual Greeting Card Generator
+        </p>
+      </div>
+      <div class="flex items-center gap-2 text-[11px] font-semibold">
+        <span class="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-cyan-300">Mobile Ready</span>
+        <span class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-emerald-300">English &amp; العربية</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Status Notification -->
+  <div
+    id="statusToast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 z-50 flex -translate-x-1/2 translate-y-6 items-center gap-2.5 rounded-2xl border border-cyan-400/40 bg-[#0A111E]/95 px-4 py-3 text-xs font-bold text-white opacity-0 shadow-2xl backdrop-blur-xl transition-all duration-300 sm:text-sm"
+  >
+    <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cyan-400/20 text-cyan-300">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+        <polyline points="20 6 9 17 4 12" />
+      </svg>
+    </span>
+    <span id="statusToastText">PNG Card Downloaded!</span>
+  </div>
+
+  <!-- iOS / In-App Browser Long-Press Save Fallback Modal -->
+  <div
+    id="iosSaveModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="obsidian-card w-full max-w-sm rounded-3xl p-5 text-center">
+      <h4 class="font-display text-base font-bold text-cyan-300">Your Eid Al Etihad PNG is Ready</h4>
+      <p class="mt-1 text-xs text-slate-300">
+        If your browser didn't save automatically, press &amp; hold the card below to save it to your photos.
+      </p>
+      <img id="iosFallbackImg" alt="Generated Happy Eid Al Etihad PNG Card" class="mx-auto mt-3 max-h-[55vh] w-auto rounded-xl border border-white/15 shadow-lg" />
+      <button
+        type="button"
+        id="closeIosModalBtn"
+        class="mt-4 w-full rounded-xl bg-cyan-400/20 py-3 text-xs font-bold uppercase tracking-wider text-cyan-200 hover:bg-cyan-400/30"
+      >
+        Close Preview
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * UAE UNION DAY • 2 DECEMBER — HAPPY EID AL ETIHAD CARD MAKER
+     * Renders 1080x1350 bilingual cards in English & Arabic across 3 original vector themes:
+     * 1. 'horizon' -> Dubai Horizon (أفق المستقبل)
+     * 2. 'oasis'   -> Golden Oasis (واحة الذهب)
+     * 3. 'crimson' -> Emirates Crimson & Emerald (فخر الإمارات)
+     */
+    (function () {
+      const BILINGUAL_GREETINGS = [
+        {
+          en: "Wishing you joy, pride, and endless blessings on Happy Eid Al Etihad!",
+          ar: "كل عام وأنتم بخير بمناسبة عيد الاتحاد الإماراتي، أدام الله على وطننا الأمن والعز والرخاء."
+        },
+        {
+          en: "May the UAE continue to shine with unity, peace, and prosperity. Happy Eid Al Etihad!",
+          ar: "نبارك لكم عيد الاتحاد المجيد، سائلين الله أن يديم على الإمارات التقدم والازدهار."
+        },
+        {
+          en: "Sending warm wishes to you and your loved ones on UAE National Day — Happy Eid Al Etihad!",
+          ar: "أسمى التهاني والتبريكات بمناسبة عيد الاتحاد، كل عام والإمارات قيادةً وشعباً بخير."
+        }
+      ];
+
+      const appState = {
+        toName: "Zayed & Family",
+        fromName: "Mariam",
+        design: "horizon", // 'horizon' | 'oasis' | 'crimson'
+        wishIndex: 0,
+        customEn: BILINGUAL_GREETINGS[0].en,
+        showStarsEmblem: true,
+        showDecStamp: true
+      };
+
+      // DOM References
+      const mainCanvas = document.getElementById("etihadCardCanvas");
+      const thumbHorizon = document.getElementById("previewThumbHorizon");
+      const thumbOasis = document.getElementById("previewThumbOasis");
+      const thumbCrimson = document.getElementById("previewThumbCrimson");
+
+      const toNameInput = document.getElementById("toNameInput");
+      const fromNameInput = document.getElementById("fromNameInput");
+      const clearToBtn = document.getElementById("clearToBtn");
+      const messageTextarea = document.getElementById("messageTextarea");
+      const msgCounter = document.getElementById("msgCounter");
+
+      const badgeStarsToggle = document.getElementById("badgeStarsToggle");
+      const badgeStampToggle = document.getElementById("badgeStampToggle");
+      const downloadCardBtn = document.getElementById("downloadCardBtn");
+      const copyGreetingBtn = document.getElementById("copyGreetingBtn");
+
+      const statusToast = document.getElementById("statusToast");
+      const statusToastText = document.getElementById("statusToastText");
+      const iosSaveModal = document.getElementById("iosSaveModal");
+      const iosFallbackImg = document.getElementById("iosFallbackImg");
+      const closeIosModalBtn = document.getElementById("closeIosModalBtn");
+
+      let toastTimeout = null;
+
+      function notifyUser(message) {
+        statusToastText.textContent = message;
+        statusToast.classList.remove("opacity-0", "translate-y-6");
+        statusToast.classList.add("opacity-100", "translate-y-0");
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          statusToast.classList.add("opacity-0", "translate-y-6");
+          statusToast.classList.remove("opacity-100", "translate-y-0");
+        }, 3200);
+      }
+
+      /**
+       * Wrap text cleanly on HTML5 Canvas (supports both LTR English and RTL Arabic)
+       */
+      function paintWrappedLines(ctx, text, centerX, startY, maxWidth, lineHeight) {
+        const words = text.split(" ");
+        let currentLine = "";
+        let y = startY;
+
+        for (let i = 0; i < words.length; i++) {
+          const candidate = currentLine + words[i] + " ";
+          if (ctx.measureText(candidate).width > maxWidth && i > 0) {
+            ctx.fillText(currentLine.trim(), centerX, y);
+            currentLine = words[i] + " ";
+            y += lineHeight;
+          } else {
+            currentLine = candidate;
+          }
+        }
+        ctx.fillText(currentLine.trim(), centerX, y);
+        return y;
+      }
+
+      /**
+       * Draw 7-point star representing the 7 Emirates
+       */
+      function paintSevenPointStar(ctx, cx, cy, outerR, innerR, color) {
+        ctx.save();
+        ctx.beginPath();
+        for (let i = 0; i < 14; i++) {
+          const radius = i % 2 === 0 ? outerR : innerR;
+          const angle = (i * Math.PI) / 7 - Math.PI / 2;
+          const px = cx + Math.cos(angle) * radius;
+          const py = cy + Math.sin(angle) * radius;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fillStyle = color;
+        ctx.fill();
+        ctx.restore();
+      }
+
+      /**
+       * Draw UAE Flag Emblem Badge
+       */
+      function paintUaeFlagBadge(ctx, x, y, w, h) {
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.5)";
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 8;
+
+        const redW = w * 0.25;
+        ctx.fillStyle = "#EF233C";
+        ctx.beginPath();
+        ctx.roundRect(x, y, redW, h, [12, 0, 0, 12]);
+        ctx.fill();
+
+        const stripeX = x + redW;
+        const stripeW = w - redW;
+        const stripeH = h / 3;
+
+        ctx.fillStyle = "#009E60";
+        ctx.beginPath();
+        ctx.roundRect(stripeX, y, stripeW, stripeH + 1, [0, 12, 0, 0]);
+        ctx.fill();
+
+        ctx.fillStyle = "#FFFFFF";
+        ctx.fillRect(stripeX, y + stripeH, stripeW, stripeH + 1);
+
+        ctx.fillStyle = "#0F172A";
+        ctx.beginPath();
+        ctx.roundRect(stripeX, y + stripeH * 2, stripeW, stripeH, [0, 0, 12, 0]);
+        ctx.fill();
+
+        ctx.shadowColor = "transparent";
+        ctx.strokeStyle = "rgba(245, 158, 11, 0.8)";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.roundRect(x, y, w, h, 12);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      /**
+       * DESIGN 1 ARTWORK: "1. Dubai Horizon (أفق المستقبل)"
+       * Futuristic neon-gold skyline with Burj Khalifa, Museum of the Future & glowing stars
+       */
+      function drawDubaiHorizonBg(ctx, w, h) {
+        const sky = ctx.createLinearGradient(0, 0, 0, h);
+        sky.addColorStop(0, "#040812");
+        sky.addColorStop(0.45, "#09172A");
+        sky.addColorStop(0.76, "#0E293D");
+        sky.addColorStop(1, "#050911");
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, w, h);
+
+        // Glowing cyan & gold cyber horizon aura
+        const glow = ctx.createRadialGradient(w * 0.5, 560, 20, w * 0.5, 560, 490);
+        glow.addColorStop(0, "rgba(0, 255, 255, 0.24)");
+        glow.addColorStop(0.5, "rgba(245, 158, 11, 0.14)");
+        glow.addColorStop(1, "rgba(4, 8, 18, 0)");
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, w, h);
+
+        // Twinkling sky stars
+        const starCoords = [
+          [160, 430], [240, 480], [380, 420], [450, 470],
+          [660, 425], [750, 475], [860, 435], [920, 495]
+        ];
+        starCoords.forEach(([sx, sy], idx) => {
+          paintSevenPointStar(ctx, sx, sy, idx % 2 === 0 ? 9 : 6, 3, idx % 2 === 0 ? "#00FFFF" : "#FDE68A");
+        });
+
+        const groundY = 780;
+
+        // Futuristic city towers
+        const blocks = [
+          [110, 625, 44, 155],
+          [170, 575, 52, 205],
+          [240, 640, 42, 140],
+          [685, 570, 50, 210],
+          [755, 615, 44, 165],
+          [820, 545, 56, 235],
+          [895, 630, 45, 150]
+        ];
+        blocks.forEach(([bx, by, bw, bh]) => {
+          ctx.fillStyle = "#0B1E33";
+          ctx.fillRect(bx, by, bw, bh);
+          ctx.strokeStyle = "rgba(0, 255, 255, 0.28)";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(bx, by, bw, bh);
+        });
+
+        // Museum of the Future neon-gold ring (left-center)
+        ctx.save();
+        ctx.strokeStyle = "#F59E0B";
+        ctx.lineWidth = 18;
+        ctx.shadowColor = "#00FFFF";
+        ctx.shadowBlur = 20;
+        ctx.beginPath();
+        ctx.ellipse(355, 718, 82, 54, -0.2, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+
+        // Burj Khalifa spire (center-right)
+        const spireX = 565;
+        const spireGrad = ctx.createLinearGradient(spireX, 275, spireX, groundY);
+        spireGrad.addColorStop(0, "#00FFFF");
+        spireGrad.addColorStop(0.35, "#F59E0B");
+        spireGrad.addColorStop(1, "#0F172A");
+        ctx.fillStyle = spireGrad;
+
+        ctx.beginPath();
+        ctx.moveTo(spireX, 270);
+        ctx.lineTo(spireX + 5, 395);
+        ctx.lineTo(spireX + 14, 485);
+        ctx.lineTo(spireX + 24, 575);
+        ctx.lineTo(spireX + 36, 675);
+        ctx.lineTo(spireX + 50, groundY);
+        ctx.lineTo(spireX - 50, groundY);
+        ctx.lineTo(spireX - 36, 675);
+        ctx.lineTo(spireX - 24, 575);
+        ctx.lineTo(spireX - 14, 485);
+        ctx.lineTo(spireX - 5, 395);
+        ctx.closePath();
+        ctx.fill();
+
+        // Neon cyan & gold waterfront horizon waves
+        ctx.beginPath();
+        ctx.moveTo(0, groundY);
+        ctx.bezierCurveTo(320, groundY - 40, 740, groundY + 45, w, groundY - 12);
+        ctx.strokeStyle = "#00FFFF";
+        ctx.lineWidth = 5;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(0, groundY + 14);
+        ctx.bezierCurveTo(340, groundY - 22, 720, groundY + 58, w, groundY + 4);
+        ctx.strokeStyle = "#F59E0B";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
+
+      /**
+       * DESIGN 2 ARTWORK: "2. Golden Oasis (واحة الذهب)"
+       * Twilight desert dunes, crescent moon, palm trees & soaring falcon
+       */
+      function drawGoldenOasisBg(ctx, w, h) {
+        const sky = ctx.createLinearGradient(0, 0, 0, h);
+        sky.addColorStop(0, "#051914");
+        sky.addColorStop(0.4, "#0E3B2E");
+        sky.addColorStop(0.7, "#92400E");
+        sky.addColorStop(1, "#140B04");
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, w, h);
+
+        // Glowing Golden Crescent Moon (Top Right)
+        ctx.save();
+        ctx.fillStyle = "#FDE68A";
+        ctx.shadowColor = "rgba(245, 158, 11, 0.65)";
+        ctx.shadowBlur = 28;
+        ctx.beginPath();
+        ctx.arc(820, 445, 58, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.beginPath();
+        ctx.arc(844, 432, 50, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        // Soaring Emirati Falcon Silhouette (Upper Left-Center)
+        ctx.save();
+        ctx.translate(275, 455);
+        ctx.fillStyle = "#F59E0B";
+        ctx.shadowColor = "rgba(0, 0, 0, 0.5)";
+        ctx.shadowBlur = 12;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.quadraticCurveTo(-60, -48, -125, -36);
+        ctx.quadraticCurveTo(-65, -4, -22, 14);
+        ctx.lineTo(-38, 48);
+        ctx.lineTo(0, 26);
+        ctx.lineTo(38, 48);
+        ctx.lineTo(22, 14);
+        ctx.quadraticCurveTo(65, -4, 125, -36);
+        ctx.quadraticCurveTo(60, -48, 0, 0);
+        ctx.fill();
+        ctx.restore();
+
+        // Back Golden Desert Dune
+        const backDune = ctx.createLinearGradient(0, 610, 0, 820);
+        backDune.addColorStop(0, "#F59E0B");
+        backDune.addColorStop(1, "#78350F");
+        ctx.fillStyle = backDune;
+        ctx.beginPath();
+        ctx.moveTo(0, 700);
+        ctx.quadraticCurveTo(300, 595, 610, 695);
+        ctx.quadraticCurveTo(850, 765, w, 660);
+        ctx.lineTo(w, h);
+        ctx.lineTo(0, h);
+        ctx.closePath();
+        ctx.fill();
+
+        // Foreground Twilight Dune
+        const frontDune = ctx.createLinearGradient(0, 715, 0, h);
+        frontDune.addColorStop(0, "#451A03");
+        frontDune.addColorStop(1, "#0A0502");
+        ctx.fillStyle = frontDune;
+        ctx.beginPath();
+        ctx.moveTo(0, 760);
+        ctx.bezierCurveTo(360, 820, 690, 675, w, 750);
+        ctx.lineTo(w, h);
+        ctx.lineTo(0, h);
+        ctx.closePath();
+        ctx.fill();
+
+        // Pair of Oasis Date Palms on Right Dune
+        const drawPalm = (px, py, scale) => {
+          ctx.save();
+          ctx.translate(px, py);
+          ctx.scale(scale, scale);
+          ctx.strokeStyle = "#180A02";
+          ctx.lineWidth = 10;
+          ctx.beginPath();
+          ctx.moveTo(0, 35);
+          ctx.quadraticCurveTo(-14, -35, 8, -95);
+          ctx.stroke();
+
+          ctx.lineWidth = 5;
+          [-2.6, -2.0, -1.4, -0.8, -0.2, 0.35].forEach((ang) => {
+            ctx.beginPath();
+            ctx.moveTo(8, -95);
+            ctx.quadraticCurveTo(
+              8 + Math.cos(ang) * 48,
+              -106 + Math.sin(ang) * 35,
+              8 + Math.cos(ang) * 82,
+              -72 + Math.sin(ang) * 46
+            );
+            ctx.stroke();
+          });
+          ctx.restore();
+        };
+
+        drawPalm(855, 725, 1.05);
+        drawPalm(925, 745, 0.82);
+      }
+
+      /**
+       * DESIGN 3 ARTWORK: "3. Emirates Crimson & Emerald (فخر الإمارات)"
+       * Bold UAE flag ribbon waves, geometric star medallion & festive fireworks
+       */
+      function drawCrimsonEmeraldBg(ctx, w, h) {
+        const bg = ctx.createLinearGradient(0, 0, w, h);
+        bg.addColorStop(0, "#1F060D");
+        bg.addColorStop(0.5, "#08291E");
+        bg.addColorStop(1, "#070B12");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, w, h);
+
+        // Festive Fireworks Bursts (Left & Right)
+        const drawFirework = (fx, fy, radius, color) => {
+          ctx.save();
+          ctx.translate(fx, fy);
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 3;
+          for (let i = 0; i < 16; i++) {
+            const angle = (i * Math.PI * 2) / 16;
+            ctx.beginPath();
+            ctx.moveTo(Math.cos(angle) * 18, Math.sin(angle) * 18);
+            ctx.lineTo(Math.cos(angle) * radius, Math.sin(angle) * radius);
+            ctx.stroke();
+          }
+          ctx.restore();
+        };
+
+        drawFirework(205, 485, 82, "rgba(245, 158, 11, 0.55)");
+        drawFirework(875, 485, 82, "rgba(0, 255, 255, 0.45)");
+
+        // Central Geometric Star Medallion
+        ctx.save();
+        ctx.translate(w * 0.5, 575);
+        ctx.strokeStyle = "rgba(245, 158, 11, 0.42)";
+        ctx.lineWidth = 3.5;
+        for (let r = 0; r < 3; r++) {
+          ctx.save();
+          ctx.rotate((r * Math.PI) / 6);
+          ctx.strokeRect(-125, -125, 250, 250);
+          ctx.restore();
+        }
+        ctx.beginPath();
+        ctx.arc(0, 0, 155, 0, Math.PI * 2);
+        ctx.strokeStyle = "rgba(0, 158, 96, 0.55)";
+        ctx.stroke();
+        ctx.restore();
+
+        // Bold Flowing UAE Flag Ribbon Waves across middle
+        const ribbonY = 720;
+        const stripes = [
+          { color: "#EF233C", offset: -24 },
+          { color: "#009E60", offset: -8 },
+          { color: "#FFFFFF", offset: 8 },
+          { color: "#0F172A", offset: 24 }
+        ];
+        stripes.forEach((s) => {
+          ctx.beginPath();
+          ctx.moveTo(40, ribbonY + s.offset);
+          ctx.bezierCurveTo(360, ribbonY - 65 + s.offset, 720, ribbonY + 65 + s.offset, w - 40, ribbonY + s.offset);
+          ctx.strokeStyle = s.color;
+          ctx.lineWidth = 15;
+          ctx.stroke();
+        });
+      }
+
+      /**
+       * MAIN COMPOSITE CARD RENDERER (1080x1350 Bilingual English & Arabic)
+       */
+      function renderCardCanvas(canvasEl, overrideDesign = null) {
+        const ctx = canvasEl.getContext("2d");
+        const w = canvasEl.width;
+        const h = canvasEl.height;
+        const activeDesign = overrideDesign || appState.design;
+        const activeGreeting = BILINGUAL_GREETINGS[appState.wishIndex];
+
+        ctx.clearRect(0, 0, w, h);
+
+        // 1. Background Theme Artwork
+        if (activeDesign === "horizon") {
+          drawDubaiHorizonBg(ctx, w, h);
+        } else if (activeDesign === "oasis") {
+          drawGoldenOasisBg(ctx, w, h);
+        } else {
+          drawCrimsonEmeraldBg(ctx, w, h);
+        }
+
+        // 2. Outer Cyber-Gold & Cyan Double Frame
+        ctx.save();
+        ctx.strokeStyle = "rgba(245, 158, 11, 0.7)";
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.roundRect(30, 30, w - 60, h - 60, 32);
+        ctx.stroke();
+
+        ctx.strokeStyle = "rgba(0, 255, 255, 0.25)";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.roundRect(44, 44, w - 88, h - 88, 24);
+        ctx.stroke();
+        ctx.restore();
+
+        // 3. Top Header: UAE Flag + Optional 7 Stars Emblem + Optional 2 Dec Stamp
+        paintUaeFlagBadge(ctx, 82, 78, 130, 80);
+
+        if (appState.showStarsEmblem) {
+          const startX = w / 2 - 126;
+          for (let i = 0; i < 7; i++) {
+            const centerStar = i === 3;
+            paintSevenPointStar(
+              ctx,
+              startX + i * 42,
+              118,
+              centerStar ? 16 : 11,
+              centerStar ? 7 : 5,
+              centerStar ? "#00FFFF" : "#F59E0B"
+            );
+          }
+        }
+
+        if (appState.showDecStamp) {
+          ctx.save();
+          ctx.fillStyle = "#EF233C";
+          ctx.beginPath();
+          ctx.roundRect(w - 236, 82, 154, 70, 16);
+          ctx.fill();
+          ctx.strokeStyle = "#F59E0B";
+          ctx.lineWidth = 2.5;
+          ctx.stroke();
+
+          ctx.textAlign = "center";
+          ctx.fillStyle = "#FFFFFF";
+          ctx.font = "800 26px 'Space Grotesk', sans-serif";
+          ctx.fillText("2 DEC", w - 159, 116);
+          ctx.fillStyle = "#FDE68A";
+          ctx.font = "700 18px 'Cairo', sans-serif";
+          ctx.fillText("٢ ديسمبر", w - 159, 141);
+          ctx.restore();
+        }
+
+        // 4. Primary Bilingual Celebration Headlines
+        ctx.save();
+        ctx.textAlign = "center";
+        ctx.shadowColor = "rgba(0, 0, 0, 0.75)";
+        ctx.shadowBlur = 16;
+
+        // English Headline
+        ctx.fillStyle = "#FFFFFF";
+        ctx.font = "700 48px 'Space Grotesk', sans-serif";
+        ctx.fillText("HAPPY EID AL ETIHAD", w / 2, 242);
+
+        // Arabic Headline
+        ctx.fillStyle = "#FDE68A";
+        ctx.font = "700 66px 'Amiri', 'Cairo', serif";
+        ctx.fillText("عيد الاتحاد الإماراتي", w / 2, 316);
+
+        // Bilingual Sub-pill
+        ctx.shadowColor = "transparent";
+        ctx.fillStyle = "rgba(6, 9, 15, 0.72)";
+        ctx.beginPath();
+        ctx.roundRect(w / 2 - 255, 340, 510, 44, 22);
+        ctx.fill();
+        ctx.strokeStyle = "rgba(0, 255, 255, 0.4)";
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.fillStyle = "#00FFFF";
+        ctx.font = "700 19px 'Plus Jakarta Sans', 'Cairo', sans-serif";
+        ctx.fillText("UAE UNION DAY  •  يوم الاتحاد الإماراتي", w / 2, 369);
+        ctx.restore();
+
+        // 5. Lower Frosted Personalization Card Panel
+        ctx.save();
+        const boxX = 80;
+        const boxY = 810;
+        const boxW = w - 160;
+        const boxH = 452;
+
+        ctx.fillStyle = "rgba(6, 10, 18, 0.86)";
+        ctx.beginPath();
+        ctx.roundRect(boxX, boxY, boxW, boxH, 28);
+        ctx.fill();
+
+        ctx.strokeStyle = "rgba(0, 255, 255, 0.35)";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.textAlign = "center";
+
+        // Recipient Name ("To: ...")
+        const displayRecipient = appState.toName.trim() || "Zayed & Family";
+        ctx.fillStyle = "#00FFFF";
+        ctx.font = "700 34px 'Space Grotesk', 'Cairo', serif";
+        ctx.fillText(displayRecipient.toUpperCase(), w / 2, boxY + 62, boxW - 60);
+
+        // Divider Line
+        const lineGrad = ctx.createLinearGradient(boxX + 110, 0, boxX + boxW - 110, 0);
+        lineGrad.addColorStop(0, "transparent");
+        lineGrad.addColorStop(0.5, "rgba(245, 158, 11, 0.75)");
+        lineGrad.addColorStop(1, "transparent");
+        ctx.strokeStyle = lineGrad;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(boxX + 110, boxY + 84);
+        ctx.lineTo(boxX + boxW - 110, boxY + 84);
+        ctx.stroke();
+
+        // Arabic Greeting Text (Wrapped cleanly for long sentences)
+        ctx.fillStyle = "#F8FAFC";
+        ctx.font = "700 28px 'Cairo', 'Amiri', sans-serif";
+        paintWrappedLines(ctx, activeGreeting.ar, w / 2, boxY + 132, boxW - 76, 40);
+
+        // English Greeting Text (Wrapped cleanly)
+        const displayEnMessage = appState.customEn.trim() || activeGreeting.en;
+        ctx.fillStyle = "#CBD5E1";
+        ctx.font = "500 24px 'Plus Jakarta Sans', sans-serif";
+        paintWrappedLines(ctx, displayEnMessage, w / 2, boxY + 236, boxW - 84, 35);
+
+        // Sender Signature ("From: ...")
+        const displaySender = appState.fromName.trim();
+        if (displaySender) {
+          ctx.fillStyle = "#F59E0B";
+          ctx.font = "italic 700 28px 'Amiri', 'Plus Jakarta Sans', sans-serif";
+          ctx.fillText(`From: ${displaySender}`, w / 2, boxY + 372, boxW - 70);
+        }
+
+        // Bottom UAE 4-Color Micro Strip
+        const stripW = 240;
+        const stripX = w / 2 - stripW / 2;
+        const stripY = boxY + 402;
+        ["#EF233C", "#009E60", "#FFFFFF", "#1E293B"].forEach((hex, idx) => {
+          ctx.fillStyle = hex;
+          ctx.fillRect(stripX + idx * (stripW / 4), stripY, stripW / 4, 6);
+        });
+
+        ctx.fillStyle = "rgba(148, 163, 184, 0.8)";
+        ctx.font = "600 15px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("UNITED ARAB EMIRATES  •  الإمارات العربية المتحدة", w / 2, boxY + 432);
+        ctx.restore();
+      }
+
+      /**
+       * Update Main Canvas and 3 Mini Thumbnail Canvases
+       */
+      function refreshAllCanvases() {
+        renderCardCanvas(mainCanvas);
+
+        [
+          { el: thumbHorizon, key: "horizon" },
+          { el: thumbOasis, key: "oasis" },
+          { el: thumbCrimson, key: "crimson" }
+        ].forEach((item) => {
+          if (item.el) {
+            item.el.width = 360;
+            item.el.height = 450;
+            renderCardCanvas(item.el, item.key);
+          }
+        });
+      }
+
+      /**
+       * Select Design Helper (Syncs Step 2 selector buttons + renders canvas)
+       */
+      function applyCardDesign(designKey) {
+        appState.design = designKey;
+        document.querySelectorAll(".theme-selector-btn").forEach((btn) => {
+          const isSelected = btn.dataset.design === designKey;
+          btn.classList.toggle("selected", isSelected);
+          btn.setAttribute("aria-checked", isSelected ? "true" : "false");
+          const tick = btn.querySelector(".selected-tick");
+          if (tick) tick.classList.toggle("hidden", !isSelected);
+        });
+        renderCardCanvas(mainCanvas);
+      }
+
+      // Event Listeners: Names & Message Inputs
+      toNameInput.addEventListener("input", (e) => {
+        appState.toName = e.target.value;
+        refreshAllCanvases();
+      });
+
+      fromNameInput.addEventListener("input", (e) => {
+        appState.fromName = e.target.value;
+        refreshAllCanvases();
+      });
+
+      clearToBtn.addEventListener("click", () => {
+        toNameInput.value = "";
+        appState.toName = "";
+        toNameInput.focus();
+        refreshAllCanvases();
+      });
+
+      messageTextarea.addEventListener("input", (e) => {
+        appState.customEn = e.target.value;
+        msgCounter.textContent = `${appState.customEn.length} / 130`;
+        renderCardCanvas(mainCanvas);
+      });
+
+      // Step 2 Design Cards
+      document.querySelectorAll(".theme-selector-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyCardDesign(btn.dataset.design);
+        });
+      });
+
+      // Section 3 Showcase Cards -> Apply Design & Scroll to Workspace
+      document.querySelectorAll(".showcase-apply-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const chosen = btn.dataset.selectDesign;
+          applyCardDesign(chosen);
+          const workspace = document.getElementById("customize-workspace");
+          if (workspace) {
+            workspace.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+          notifyUser("Card design applied! Customize your name below.");
+        });
+      });
+
+      // Step 3 Greeting Presets
+      document.querySelectorAll(".wish-choice-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.wish);
+          appState.wishIndex = idx;
+          appState.customEn = BILINGUAL_GREETINGS[idx].en;
+          messageTextarea.value = appState.customEn;
+          msgCounter.textContent = `${appState.customEn.length} / 130`;
+
+          document.querySelectorAll(".wish-choice-btn").forEach((b) => {
+            const active = Number(b.dataset.wish) === idx;
+            b.classList.toggle("active", active);
+            b.classList.toggle("border-cyan-400/50", active);
+            b.classList.toggle("bg-cyan-400/15", active);
+            b.classList.toggle("text-cyan-200", active);
+            b.classList.toggle("border-white/10", !active);
+            b.classList.toggle("bg-white/5", !active);
+            b.classList.toggle("text-slate-300", !active);
+          });
+
+          refreshAllCanvases();
+        });
+      });
+
+      // Emblem Toggles
+      badgeStarsToggle.addEventListener("click", () => {
+        appState.showStarsEmblem = !appState.showStarsEmblem;
+        badgeStarsToggle.setAttribute("aria-pressed", String(appState.showStarsEmblem));
+        badgeStarsToggle.classList.toggle("border-amber-400/45", appState.showStarsEmblem);
+        badgeStarsToggle.classList.toggle("bg-amber-400/15", appState.showStarsEmblem);
+        badgeStarsToggle.classList.toggle("text-amber-200", appState.showStarsEmblem);
+        badgeStarsToggle.classList.toggle("border-white/10", !appState.showStarsEmblem);
+        badgeStarsToggle.classList.toggle("bg-white/5", !appState.showStarsEmblem);
+        badgeStarsToggle.classList.toggle("text-slate-400", !appState.showStarsEmblem);
+        refreshAllCanvases();
+      });
+
+      badgeStampToggle.addEventListener("click", () => {
+        appState.showDecStamp = !appState.showDecStamp;
+        badgeStampToggle.setAttribute("aria-pressed", String(appState.showDecStamp));
+        badgeStampToggle.classList.toggle("border-cyan-400/45", appState.showDecStamp);
+        badgeStampToggle.classList.toggle("bg-cyan-400/15", appState.showDecStamp);
+        badgeStampToggle.classList.toggle("text-cyan-200", appState.showDecStamp);
+        badgeStampToggle.classList.toggle("border-white/10", !appState.showDecStamp);
+        badgeStampToggle.classList.toggle("bg-white/5", !appState.showDecStamp);
+        badgeStampToggle.classList.toggle("text-slate-400", !appState.showDecStamp);
+        refreshAllCanvases();
+      });
+
+      /**
+       * Download High-Res PNG Card (Works on Mobile Phones & Desktops)
+       */
+      function triggerDownloadLink(url, filename) {
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+
+      downloadCardBtn.addEventListener("click", () => {
+        try {
+          renderCardCanvas(mainCanvas);
+          const cleanSlug = (appState.toName.trim() || "UAE")
+            .replace(/[^a-zA-Z0-9\u0600-\u06FF_-]+/g, "_")
+            .slice(0, 24);
+          const filename = `Happy_Eid_Al_Etihad_${cleanSlug}.png`;
+
+          mainCanvas.toBlob((blob) => {
+            if (!blob) {
+              triggerDownloadLink(mainCanvas.toDataURL("image/png"), filename);
+              return;
+            }
+            const blobUrl = URL.createObjectURL(blob);
+            triggerDownloadLink(blobUrl, filename);
+
+            // Provide long-press save modal on iOS Safari if needed
+            const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+            if (isIOS) {
+              iosFallbackImg.src = mainCanvas.toDataURL("image/png");
+              iosSaveModal.classList.remove("hidden");
+              iosSaveModal.classList.add("flex");
+            }
+
+            setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
+          }, "image/png", 1.0);
+
+          notifyUser("PNG Card downloaded! Ready to share.");
+        } catch (error) {
+          console.error("PNG download error:", error);
+          notifyUser("Long-press the preview card to save PNG.");
+        }
+      });
+
+      closeIosModalBtn.addEventListener("click", () => {
+        iosSaveModal.classList.add("hidden");
+        iosSaveModal.classList.remove("flex");
+      });
+
+      /**
+       * Copy Bilingual Greeting Text (iFrame & Mobile Safe)
+       */
+      copyGreetingBtn.addEventListener("click", () => {
+        const activeGreeting = BILINGUAL_GREETINGS[appState.wishIndex];
+        const enText = appState.customEn.trim() || activeGreeting.en;
+        const recipientLine = appState.toName.trim() || "Zayed & Family";
+        const senderLine = appState.fromName.trim() ? `\nFrom: ${appState.fromName.trim()}` : "";
+
+        const formattedText = `🇦🇪 Happy Eid Al Etihad • عيد الاتحاد الإماراتي (2 December)\n\nTo: ${recipientLine}\n${activeGreeting.ar}\n${enText}${senderLine}`;
+
+        const helperInput = document.createElement("textarea");
+        helperInput.value = formattedText;
+        helperInput.style.position = "fixed";
+        helperInput.style.opacity = "0";
+        document.body.appendChild(helperInput);
+        helperInput.focus();
+        helperInput.select();
+
+        try {
+          document.execCommand("copy");
+          notifyUser("Bilingual greeting copied to clipboard!");
+        } catch (err) {
+          notifyUser("Unable to copy greeting text.");
+        }
+        document.body.removeChild(helperInput);
+      });
+
+      // Re-render once Google Fonts finish loading
+      window.addEventListener("load", () => {
+        refreshAllCanvases();
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => {
+            refreshAllCanvases();
+          });
+        }
+      });
+
+      refreshAllCanvases();
+    })();
+  </script>
+</body>
+</html>
